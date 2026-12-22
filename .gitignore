@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+.local-db/
+data/
+results/
+*.csv
+*.log
+*.dump
+*.pem
+*.key
+.idea/
+.vscode/

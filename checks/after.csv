@@ -1,0 +1,55 @@
+Ряд,Метод,Режим,Строк в таблице,Сигналов,F1,SHA256
+demo,ma,Около первого сигнала,7,1,"1,000",79d8233e03a7426f0a901a158e2904e9ff298bf99d987b12e8580b6ffdcca340
+demo,ma,Только сигналы,1,1,"1,000",e122cd282dbe72ab6607c7fc0bd056199e4ac73c9c21115ecfc3c303d42d63cc
+demo,ma,Весь ряд,32,1,"1,000",32324bcdd0ecda3a7801f4a677f2b9b5eacb6b0dbc2ee74cd0b4901712eb7116
+demo,zscore,Около первого сигнала,7,1,"1,000",c28f68f6dad677dc5bc150401c75be783907b0bb136d1ad3d16b4c11f03af3ac
+demo,zscore,Только сигналы,1,1,"1,000",c669334539d21aad7b5a0aa275386bcd0d3686739cd2f90b6d351f78de9cb0db
+demo,zscore,Весь ряд,32,1,"1,000",53218163ad2e9f75858698f3aff3fcfafd929eea373fd7b44766d0c235aba1f2
+demo,ewma,Около первого сигнала,7,2,"0,667",b64841a7b53ed0649325c7a3a95f43d3cf39edf8beb8f7adb47789473e4e6275
+demo,ewma,Только сигналы,2,2,"0,667",2ea659da6510db316baae7b77eea301568fd28ed66a2b1e93940c3a7b4c51d48
+demo,ewma,Весь ряд,32,2,"0,667",6a1f0dfff08fe60a22158133b5f2cdac87eb652a499473e736a097b4937733fe
+net,ma,Около первого сигнала,10,0,—,e7bf6d50ac81675fa784b8210e51ba0aa7ed5fe383deb858fbf9d35f94b0e0b7
+net,ma,Только сигналы,0,0,—,575b425b14a3910bfd3c80c82b131db5241330b8a491f6215f2abc54f7acaba6
+net,ma,Весь ряд,4967,0,—,1ce0a07e15280a3fc5a2decd6620b09dcc10aa4df0c1055cd783cfed2c50e021
+net,zscore,Около первого сигнала,7,82,—,78a63ac76abc4a3c699947d9e6321729759bfc44b26a886323bb02fb012cc2ba
+net,zscore,Только сигналы,82,82,—,bf3bdcedf19ffda63c205de5af2e02ace3c7eb6f80006c4d5cfea99411665ac5
+net,zscore,Весь ряд,4967,82,—,0eadba971205b253c043cc2ee15fc1829071c194fd0ca06d21b12fde785af9bb
+net,ewma,Около первого сигнала,10,0,—,e91e8c4a298b22c17561a2dab9293b4aa8be8bf8ac09a1f347dd7463f1317c50
+net,ewma,Только сигналы,0,0,—,ad681d119992c62bdadd15383fb9bd398d241d1c51366e4bfb7ced7a6cd157ba
+net,ewma,Весь ряд,4967,0,—,8a5b1881e3b0482bea33129a4267d4cb1f4b962069b1f40f106d7fd5d3837e06
+labeled,ma,Около первого сигнала,10,0,"0,000",caeda5f88403dac3262197c4ebe30ae47c2ed0c6c61ab744d8c3ad9ee1163899
+labeled,ma,Только сигналы,0,0,"0,000",8e1eebe5a8f14e2030d23022e6e79031cbebb399c72a6f61b3d337b57fb1002c
+labeled,ma,Весь ряд,4967,0,"0,000",4a1fdd35ca15a81dc72346639d004ebe996ada317cd3b005cda5ccc0f505b91c
+labeled,zscore,Около первого сигнала,7,82,"0,336",83090290b4aa1186e5544e7f76c11ea86d0b5b7982b7e29a411b3b65df2ebafb
+labeled,zscore,Только сигналы,82,82,"0,336",a8488d6763f85e504cb1bacd459f7a01ed3b1d283855fca812d02be9a157267d
+labeled,zscore,Весь ряд,4967,82,"0,336",254e20b05bfc7200f4628f1b4647e4a27d53ba7f060446efb3c32a8d544fffed
+labeled,ewma,Около первого сигнала,10,0,"0,000",1159d5e3d3ea8b68a726a3f7ca55b5a6ca620cb7218f73929fb7d74c24e45a15
+labeled,ewma,Только сигналы,0,0,"0,000",97d26b57ad0cbf5663bb22938ebf6923a6e9f9cc80a0ef1a3b6f4f901ef97cd2
+labeled,ewma,Весь ряд,4967,0,"0,000",16679c919427e21aa1e31e392f5efcef9ab588fcec2e27a3ea6ba478596cd0d7
+short,ma,Около первого сигнала,3,0,—,a88ec481a4f1addd07f29e44df219d975c16c4f45849ee7bd624972e429ea391
+short,ma,Только сигналы,0,0,—,9516a1a465276e2e8c183ad09d52043f5269122c45670801cccdc24df52681fd
+short,ma,Весь ряд,3,0,—,a88ec481a4f1addd07f29e44df219d975c16c4f45849ee7bd624972e429ea391
+short,zscore,Около первого сигнала,3,0,—,9346f1bdca7cca0923894bad3c77ebca2947e6d781bd175efaa2526f6836e81e
+short,zscore,Только сигналы,0,0,—,3af39aabbdde5fcafb92baba74ac24e126eebd84fc259dccdef37a4213af4974
+short,zscore,Весь ряд,3,0,—,9346f1bdca7cca0923894bad3c77ebca2947e6d781bd175efaa2526f6836e81e
+short,ewma,Около первого сигнала,3,0,—,3274da04663e5b456d7ea9df6a1171afed73d7901f61d64c61b737a551c19f6d
+short,ewma,Только сигналы,0,0,—,7ac30487a2e813acdad6c21602b0b73742aa00fd8b705550d2b852fdda8228d9
+short,ewma,Весь ряд,3,0,—,3274da04663e5b456d7ea9df6a1171afed73d7901f61d64c61b737a551c19f6d
+s5_clean,ma,Около первого сигнала,7,9,"0,000",5cb7c3e4509e95de491d4c5d0e861bfcc775494d483c1def7bb8289011f394d3
+s5_clean,ma,Только сигналы,9,9,"0,000",507379350d28e3579e0f04e01feba5581a7465d32c191d375c973d2b96a769eb
+s5_clean,ma,Весь ряд,4000,9,"0,000",65ab61758768e7af9e2f0bc4c16452b98084f6def9a9dcc346f409cf077bd9c7
+s5_clean,zscore,Около первого сигнала,7,29,"0,000",c068c4b84a769d37225f66071f0741d379803540a21346b44c2cbc7d932b9c80
+s5_clean,zscore,Только сигналы,29,29,"0,000",69cc4a5c4ed74c4f9a93c20282799e2a7ff20d8b23cc67ff1b50a1e30caf048a
+s5_clean,zscore,Весь ряд,4000,29,"0,000",1a873d24f8accee36c421b4c8875ff4ac368ed74524aad0925e03e326baf5850
+s5_clean,ewma,Около первого сигнала,7,14,"0,000",cb2aa4b85ceeb9f2491ac1e72ca9e7f21eca329ecb12bede43e189dc7651a87e
+s5_clean,ewma,Только сигналы,14,14,"0,000",77346d9b9d2747050295d7f57d430409ed4e1f17adfd8f1aba98e23905c5c854
+s5_clean,ewma,Весь ряд,4000,14,"0,000",dc92d9249cb9d3647d963b41c27633a5f40984ce854babb63929c88dc05292ce
+s6_gaps,ma,Около первого сигнала,7,45,"0,871",d7d78d944ea85b3f6130a70321ca610bc655ddcf23d4c9915bede64b27d6791a
+s6_gaps,ma,Только сигналы,45,45,"0,871",0fb6464575ca7abbc2501ac4e9fd124699f7bb466c629cbb480c9ae785b9f6fa
+s6_gaps,ma,Весь ряд,4000,45,"0,871",d79381a6c93ddf5c32e3f877dc8cf02e7b339d4706ef23a9acd33373f3b3193d
+s6_gaps,zscore,Около первого сигнала,7,61,"0,673",c26eb3f1c77bb7bf24ca85f1f7d25f3bf20ae1afce3b69df64bdc0307bc464c6
+s6_gaps,zscore,Только сигналы,61,61,"0,673",6907add6e2e8c9e764d3d48d5429423bbb2effd7d2921f4e1ae528e45fe91632
+s6_gaps,zscore,Весь ряд,4000,61,"0,673",63b0f2966ffb6e83252632a24d7c8dd01aa5dacfa2c49da45f47cf13804d240a
+s6_gaps,ewma,Около первого сигнала,7,53,"0,796",dfa3ae31fdfd5b4f81fe9d2d911d84cfb0a64c7483aeecdaa426062f3d2c8aa5
+s6_gaps,ewma,Только сигналы,53,53,"0,796",cc745ba0a5db5ed30e55005185062442fcb2c526965356ef4e987513fe290279
+s6_gaps,ewma,Весь ряд,4000,53,"0,796",fef32241e2a4ee2987c465536c53a86d1dce5d7a49f1c8c66e01d4930e5206c6

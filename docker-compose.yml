@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: anomaly
+      POSTGRES_USER: anomaly
+      POSTGRES_PASSWORD: "${PGPASSWORD:?Укажите пароль для локальной базы в PGPASSWORD}"
+    ports:
+      - "127.0.0.1:${PGPORT:-15440}:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "anomaly", "-d", "anomaly"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d:ro
+      - krdata:/var/lib/postgresql/data
+
+volumes:
+  krdata:
